@@ -1,0 +1,28 @@
+# beauty-app-pro/pubspec.yaml
+
+name: beauty_provider       # ← for customer app keep this name
+# name: beauty_provider      # ← for provider app use this name instead
+description: A new Flutter project.
+publish_to: "none"
+version: 1.0.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.0.0
+  go_router: ^14.0.0
+  # ←←← ONLY THIS LINE IS NEW ←←←
+  image_picker: ^1.1.2
+  # your other dependencies (keep whatever you already have below)
+  cupertino_icons: ^1.0.8
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

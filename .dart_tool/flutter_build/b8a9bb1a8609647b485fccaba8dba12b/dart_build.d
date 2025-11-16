@@ -1,0 +1,1 @@
+ C:\\Users\\Thinkpad\\beauty-app\\beauty-app-pro\\.dart_tool\\flutter_build\\b8a9bb1a8609647b485fccaba8dba12b\\dart_build_result.json: 
